@@ -1,0 +1,25 @@
+# Python and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated artifacts
+/outputs/
+/checkpoints/
+/figures/
+/logs/
+*.pt
+*.pth
+*.log
+
+# Local datasets
+/data/*
+!/data/sp500_intraday_daily_returns.csv
